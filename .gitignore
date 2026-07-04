@@ -1,0 +1,42 @@
+# Secrets / local config — NEVER commit these
+.env
+config.json
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cursor/
+
+# Test artifacts
+test-results/
+coverage/
+.nyc_output/
+
+# Logs
+*.log
+logs/
+
+# Misc
+.cache/
+tmp/
+*.local
+
+# Test artifacts
+tool-results/
+worklog.md
+upload/

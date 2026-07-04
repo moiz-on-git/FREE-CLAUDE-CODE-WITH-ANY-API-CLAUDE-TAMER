@@ -1,0 +1,27 @@
+{
+  "name": "claude-tamer",
+  "version": "1.0.0",
+  "description": "Claude Tamer — Tame any LLM (NVIDIA NIM, OpenRouter, Groq, OpenAI, etc.) to power Claude Code. Zero runtime dependencies — requires only Node.js 18+.",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "claude-tamer": "src/launch.js"
+  },
+  "scripts": {
+    "start": "node src/launch.js",
+    "dev": "node --watch src/launch.js",
+    "test": "node test/test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude-code",
+    "anthropic",
+    "nvidia",
+    "nim",
+    "proxy",
+    "llm"
+  ],
+  "license": "MIT"
+}
